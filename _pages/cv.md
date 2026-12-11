@@ -31,6 +31,7 @@ Here is a short web version of my CV. For the complete version, see [CV (PDF)](/
 
 ## Student Supervision
 
+- Praneeth Kolapalli, Ph.D. student, KTH (Nov 2026 - Present)
 - Federico Calzoni, Master thesis student, IRISA (Feb. 2026 - Aug. 2026)
 - Hector Adriel Sanvicente Solis, Master thesis student, KTH (Jan. 2026 - Jun. 2026)
 - Joao Miguel Goncalves Zenario, Master thesis student, KTH (Jan. 2026 - Jun. 2026)
